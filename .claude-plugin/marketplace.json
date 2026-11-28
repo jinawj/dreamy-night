@@ -1,0 +1,5 @@
+{
+  "name": "dreamy-night-marketplace",
+  "owner": { "name": "dreamy-night" },
+  "plugins": [{ "name": "dreamy-night", "source": "./" }]
+}
